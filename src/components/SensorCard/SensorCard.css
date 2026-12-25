@@ -1,0 +1,49 @@
+.sensor-card {
+    border: 1px solid #e0e0e0;
+    border-radius: 8px;
+    padding: 16px;
+    background: #fff;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.sensor-card__header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.sensor-card__title {
+    font-weight: 600;
+}
+
+.sensor-card__status {
+    cursor: pointer;
+    background: none;
+    border: none;
+    padding: 0;
+    font: inherit;
+}
+
+.sensor-card__divider {
+    border: none;
+    border-top: 1px solid #eee;
+    margin: 0;
+}
+
+.sensor-card__type {
+    color: #555;
+    font-size: 14px;
+}
+
+.sensor-card__controls {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    justify-content: center;
+}
+
+.sensor-card__unit {
+    color: #777;
+}

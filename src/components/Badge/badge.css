@@ -1,0 +1,12 @@
+.badge {
+    display: inline-block;
+    padding: 2px 8px;
+    border-radius: 999px;
+    font-size: 12px;
+    font-weight: 600;
+    color: #fff;
+}
+
+.badge--active  { background: #2ecc71; }
+.badge--warning { background: #f1c40f; color: #222; }
+.badge--offline { background: #95a5a6; }
